@@ -1,1 +1,5 @@
-console.log("efn 6767 ")
+function calcularArea(b, h){
+    return (b * h)
+}
+
+console.log(calcularArea(5, 10))
